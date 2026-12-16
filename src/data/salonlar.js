@@ -21,7 +21,9 @@ export function maliyet(f, m) {
 export const tl = n => Math.round(n).toLocaleString('tr-TR') + ' TL'
 export const kucuk = s => s.toLocaleLowerCase('tr')
 
-const json = async u => { const r = await fetch(u); if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) throw Error(r.status); return r.json() }
+// Site alt klasörde de çalışsın: kullanici.github.io/hangigym/
+export const yol = u => u.startsWith('/') ? import.meta.env.BASE_URL + u.slice(1) : u
+const json = async adres => { const u = yol(adres); const r = await fetch(u); if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) throw Error(r.status); return r.json() }
 // Salonların kendi sitelerinden toplanan ayrıntılar: npm run detay
 export const HIZMET = { havuz: 'Havuz', sauna: 'Sauna', buhar: 'Buhar odası', hamam: 'Hamam', dus: 'Duş', oto: 'Otopark', kadin: 'Kadınlara özel', grup: 'Grup dersleri', pt: 'Kişisel antrenör', reformer: 'Reformer', ems: 'EMS', rack: 'Squat rack', yoga: 'Yoga', pilates: 'Pilates', zumba: 'Zumba', spinning: 'Spinning', crossfit: 'CrossFit', boks: 'Boks', kickboks: 'Kickboks', dans: 'Dans', cocuk: 'Çocuk etkinlikleri', diyet: 'Beslenme danışmanlığı', deneme: 'Deneme dersi' }
 const ayrintili = (l, d) => l.map(g => { const x = d[g.id], s = { ...g, kaynak: 'rehber' }; if (!x) return s

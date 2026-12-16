@@ -71,7 +71,11 @@ Saha bilgisi de eklenebilir: `"ozellik": { "rack": 4, "dondur": 30, "grup": 1, "
 
 `tur`: `ay` (kaç aidat), `oran` (kalan ayların yüzdesi), `tl` (sabit tutar).
 
-## Yayınla
+## GitHub Pages'te yayınla
+
+`main` dalına her gönderimde `.github/workflows/yayinla.yml` siteyi derleyip yayınlar. Bir kez yapılacak ayar: depoda Settings > Pages > Source: GitHub Actions. Burada `api/` klasörü çalışmaz, salonlar `public/salonlar/` içinden gelir.
+
+## Vercel'de yayınla
 
 Vercel'e yükle, `GOOGLE_PLACES_KEY` değişkenini ekle, İsimtescil'de hangigym.com DNS kaydını Vercel'in verdiği değere yönlendir. `api/` klasörü kendiliğinden çalışır.
 

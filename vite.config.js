@@ -32,6 +32,7 @@ export default defineConfig(({ mode }) => {
   Object.assign(process.env, loadEnv(mode, process.cwd(), 'GOOGLE_'))
   const demo = mode === 'demo'
   return {
+    base: './',
     plugins: [react(), yerelApi(), demoVeri(demo), demo && viteSingleFile()],
     build: demo ? { outDir: 'demo', copyPublicDir: false } : {},
   }
