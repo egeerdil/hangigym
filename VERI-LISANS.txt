@@ -1,0 +1,9 @@
+Salon kayıtları (public/salonlar/)
+Overture Maps Foundation, places teması. https://docs.overturemaps.org/attribution/
+Kaynaklar: Meta, Microsoft ve diğerleri (CDLA Permissive 2.0), Foursquare (Apache 2.0), AllThePlaces (CC0 1.0).
+Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+Kayıtlar süzüldü, il ve ilçeye ayrıldı, telefonlar biçimlendirildi, tekrarlar çıkarıldı.
+
+İlçe sınırları (scripts/ilce-sinirlari.json)
+© OpenStreetMap katkıcıları, ODbL 1.0. geoBoundaries TUR ADM2 üzerinden, sadeleştirildi.
+https://www.openstreetmap.org/copyright

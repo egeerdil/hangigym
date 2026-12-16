@@ -1,0 +1,6 @@
+node_modules
+scripts/detay-durum.json
+dist
+demo
+.env
+.env.local
